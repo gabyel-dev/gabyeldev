@@ -5,12 +5,7 @@ import {
   faMobileScreenButton,
 } from "@fortawesome/free-solid-svg-icons";
 import Skew from "../skewBG";
-import {
-  faNodeJs,
-  faJs,
-  faReact,
-  faNode,
-} from "@fortawesome/free-brands-svg-icons";
+import { faReact, faNode } from "@fortawesome/free-brands-svg-icons";
 
 const code = <FontAwesomeIcon icon={faCode} />;
 const js = <FontAwesomeIcon icon={faMobileScreenButton} />;
@@ -18,7 +13,6 @@ const server = <FontAwesomeIcon icon={faPaintBrush} />;
 
 const react = <FontAwesomeIcon icon={faReact} />;
 const nodeJS = <FontAwesomeIcon icon={faNode} />;
-const py = <FontAwesomeIcon icon={faJs} />;
 
 export default function About() {
   return (
